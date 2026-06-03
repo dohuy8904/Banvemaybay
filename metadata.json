@@ -1,0 +1,5 @@
+{
+  "name": "AirPass - Hệ thống đặt vé máy bay",
+  "description": "Hệ thống đặt vé máy bay toàn diện với các tính năng cho người dùng và quản trị viên, tích hợp tìm kiếm, đặt chỗ và quản lý chuyến bay.",
+  "requestFramePermissions": []
+}
