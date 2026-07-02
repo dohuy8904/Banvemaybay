@@ -47,21 +47,6 @@ Người dùng có thể đăng ký tài khoản, đăng nhập, tìm kiếm chu
 
 ---
 
-## Giao diện
-
-### Trang chủ
-
-(Thêm ảnh)
-
-### Đăng nhập
-
-(Thêm ảnh)
-
-### Đặt vé
-
-(Thêm ảnh)
-
----
 
 ## Cài đặt
 
